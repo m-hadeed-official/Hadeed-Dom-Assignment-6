@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Form container */
+form {
+  background: #ffffff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Form groups */
+form div {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #334155;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Submit button */
+input[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+/* Reset button */
+input[type="reset"] {
+  background-color: #e2e8f0;
+  margin-left: 5px;
+}
+
+input[type="reset"]:hover {
+  background-color: #cbd5e1;
+}
+
+/* Error paragraph */
+#t5Para {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: #dc2626;
+}
